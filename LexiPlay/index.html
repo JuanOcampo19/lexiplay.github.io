@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LexiPlay Medellín</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app-container">
+        <section id="welcome-screen">
+            <header>
+                <h1>LexiPlay</h1>
+                <p class="subtitle">Semillero Ágil Project</p>
+            </header>
+            <div class="mascot-container">
+                <div class="mascot">🌟</div>
+            </div>
+            <h2>¡Hola!</h2>
+            <p>¿Listo para una nueva misión en Medellín?</p>
+            <button class="btn-main" onclick="startApp()">¡A JUGAR!</button>
+        </section>
+
+        <section id="game-screen" class="hidden">
+            <div class="header-game">
+                <div class="progress-container">
+                    <div id="progress-bar"></div>
+                </div>
+                <div class="score-display">Puntos: <span id="score">0</span></div>
+            </div>
+
+            <div class="exercise-card">
+                <p class="instruction">Toca la letra correcta:</p>
+                <div class="word-display">
+                    <span id="prefix"></span>
+                    <span class="drop-zone">?</span>
+                    <span id="suffix"></span>
+                </div>
+            </div>
+
+            <div id="options-container" class="options-grid"></div>
+        </section>
+    </div>
+
+    <script src="scrip.js"></script>
+</body>
+</html>
